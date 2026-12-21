@@ -4,7 +4,7 @@ A mobile-friendly rhythm game in the browser. Notes fall in four lanes; tap or h
 
 **Play:** [kennethteh90.github.io/guitar-hero](https://kennethteh90.github.io/guitar-hero/)
 
-Built with [Phaser 3](https://phaser.io/) and Vite. Supports multi-touch, generated charts, and a song-select / results loop.
+Built with [Phaser 4](https://phaser.io/) and Vite. Supports multi-touch, generated charts, and a song-select / results loop.
 
 ## Local development
 
